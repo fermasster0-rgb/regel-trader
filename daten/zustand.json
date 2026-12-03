@@ -1,14 +1,14 @@
 {
  "start_ms": 1795698867008,
- "tag": 7,
- "abgeschlossene_tage": 6,
+ "tag": 8,
+ "abgeschlossene_tage": 7,
  "letzte_kerze": {
-  "BTC": 1796212800000,
-  "ETH": 1796212800000
+  "BTC": 1796299200000,
+  "ETH": 1796299200000
  },
  "preise": {
-  "BTC": 59707.26,
-  "ETH": 1667.83
+  "BTC": 54682.14,
+  "ETH": 1611.11
  },
  "parameter": {
   "n_trend": 200,
@@ -60,13 +60,13 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 9804.72
+  "wert": 8979.53
  },
  "bremse": {
-  "aktiv": true,
-  "bis_ms": 1796237401000,
-  "grund": "Schock-Meldung: Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-  "quelle": "The Block https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+  "aktiv": false,
+  "bis_ms": null,
+  "grund": "",
+  "quelle": "",
   "nachrichten_ok": true
  },
  "ereignisse": []
