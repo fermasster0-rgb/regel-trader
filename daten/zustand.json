@@ -1,14 +1,14 @@
 {
  "start_ms": 1795698867008,
- "tag": 13,
- "abgeschlossene_tage": 12,
+ "tag": 14,
+ "abgeschlossene_tage": 13,
  "letzte_kerze": {
-  "BTC": 1796760000000,
-  "ETH": 1796760000000
+  "BTC": 1796803200000,
+  "ETH": 1796803200000
  },
  "preise": {
-  "BTC": 47328.08,
-  "ETH": 1429.18
+  "BTC": 48582.57,
+  "ETH": 1442.56
  },
  "parameter": {
   "n_trend": 200,
@@ -60,13 +60,13 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 7771.9
+  "wert": 7977.9
  },
  "bremse": {
   "aktiv": true,
-  "bis_ms": 1796814047000,
-  "grund": "Schock-Meldung: ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-  "quelle": "Cointelegraph https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "bis_ms": 1796857200000,
+  "grund": "Termin: US-Zinsentscheid (FOMC)",
+  "quelle": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "nachrichten_ok": true
  },
  "ereignisse": []
