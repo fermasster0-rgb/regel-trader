@@ -3,12 +3,12 @@
  "tag": 14,
  "abgeschlossene_tage": 13,
  "letzte_kerze": {
-  "BTC": 1796803200000,
-  "ETH": 1796803200000
+  "BTC": 1796860800000,
+  "ETH": 1796860800000
  },
  "preise": {
-  "BTC": 48582.57,
-  "ETH": 1442.56
+  "BTC": 48896.06,
+  "ETH": 1481.08
  },
  "parameter": {
   "n_trend": 200,
@@ -60,13 +60,13 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 7977.9
+  "wert": 8029.38
  },
  "bremse": {
   "aktiv": true,
-  "bis_ms": 1796857200000,
-  "grund": "Termin: US-Zinsentscheid (FOMC)",
-  "quelle": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+  "bis_ms": 1796923800000,
+  "grund": "Termin: US-Inflationszahlen (CPI)",
+  "quelle": "https://www.bls.gov/schedule/news_release/cpi.htm",
   "nachrichten_ok": true
  },
  "ereignisse": []
