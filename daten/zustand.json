@@ -3,12 +3,12 @@
  "tag": 17,
  "abgeschlossene_tage": 16,
  "letzte_kerze": {
-  "BTC": 1797091200000,
-  "ETH": 1797091200000
+  "BTC": 1797134400000,
+  "ETH": 1797134400000
  },
  "preise": {
-  "BTC": 47781.7,
-  "ETH": 1464.0
+  "BTC": 48656.86,
+  "ETH": 1493.07
  },
  "parameter": {
   "n_trend": 200,
@@ -60,7 +60,7 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 7846.39
+  "wert": 7990.1
  },
  "bremse": {
   "aktiv": true,
