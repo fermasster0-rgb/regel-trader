@@ -1,14 +1,14 @@
 {
  "start_ms": 1795698867008,
- "tag": 25,
- "abgeschlossene_tage": 24,
+ "tag": 26,
+ "abgeschlossene_tage": 25,
  "letzte_kerze": {
-  "BTC": 1797825600000,
-  "ETH": 1797825600000
+  "BTC": 1797854400000,
+  "ETH": 1797854400000
  },
  "preise": {
-  "BTC": 45977.76,
-  "ETH": 1524.29
+  "BTC": 45185.4,
+  "ETH": 1481.84
  },
  "parameter": {
   "n_trend": 200,
@@ -60,13 +60,13 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 7550.16
+  "wert": 7420.04
  },
  "bremse": {
-  "aktiv": false,
-  "bis_ms": null,
-  "grund": "",
-  "quelle": "",
+  "aktiv": true,
+  "bis_ms": 1797957054000,
+  "grund": "Schock-Meldung: Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+  "quelle": "The Block https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
   "nachrichten_ok": true
  },
  "ereignisse": []
