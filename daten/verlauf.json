@@ -481,5 +481,12 @@
   "mit_bremse": 10000.0,
   "mutig": 10000.0,
   "btc_halten": 7462.36
+ },
+ {
+  "zeit": 1797993114087,
+  "ohne_bremse": 10000.0,
+  "mit_bremse": 10000.0,
+  "mutig": 10000.0,
+  "btc_halten": 7887.78
  }
 ]

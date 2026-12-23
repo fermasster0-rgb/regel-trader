@@ -3,12 +3,12 @@
  "tag": 27,
  "abgeschlossene_tage": 26,
  "letzte_kerze": {
-  "BTC": 1797955200000,
-  "ETH": 1797955200000
+  "BTC": 1797969600000,
+  "ETH": 1797969600000
  },
  "preise": {
-  "BTC": 45443.09,
-  "ETH": 1482.52
+  "BTC": 48033.77,
+  "ETH": 1546.79
  },
  "parameter": {
   "n_trend": 200,
@@ -60,13 +60,13 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 7462.36
+  "wert": 7887.78
  },
  "bremse": {
-  "aktiv": false,
-  "bis_ms": null,
-  "grund": "",
-  "quelle": "",
+  "aktiv": true,
+  "bis_ms": 1798066948000,
+  "grund": "Schock-Meldung: Crypto exchange Paribu halts withdrawals after hot wallet incident",
+  "quelle": "Cointelegraph https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "nachrichten_ok": true
  },
  "ereignisse": []
