@@ -3,12 +3,12 @@
  "tag": 30,
  "abgeschlossene_tage": 29,
  "letzte_kerze": {
-  "BTC": 1798185600000,
-  "ETH": 1798185600000
+  "BTC": 1798214400000,
+  "ETH": 1798214400000
  },
  "preise": {
-  "BTC": 50343.18,
-  "ETH": 1610.17
+  "BTC": 49462.01,
+  "ETH": 1577.04
  },
  "parameter": {
   "n_trend": 200,
@@ -23,18 +23,23 @@
   "ohne_bremse": {
    "name": "Ohne Bremse",
    "stufe": "Ruhig",
-   "bargeld": 10000.0,
+   "bargeld": 8481.992757498265,
    "pleite": false,
-   "positionen": {},
-   "vorgemerkt": {
+   "positionen": {
     "ETH": {
-     "art": "kauf",
-     "grund": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
-     "stop_abstand": 107.0362086626734
+     "coin": "ETH",
+     "menge": 0.9413437536842667,
+     "einstieg": 1610.98509,
+     "einstieg_zeit": 1798200000000,
+     "stop": 1505.6387672245314,
+     "hoechster_schluss": 1610.98509,
+     "geliehen": 0.0,
+     "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
     }
    },
+   "vorgemerkt": {},
    "trades": [],
-   "wert": 10000.0,
+   "wert": 9964.3,
    "abgeschlossene_trades": 0,
    "urteil": "laeuft"
   },
@@ -53,18 +58,23 @@
   "mutig": {
    "name": "Mutig",
    "stufe": "Mutig + Hebel",
-   "bargeld": 10000.0,
+   "bargeld": 5445.978272494793,
    "pleite": false,
-   "positionen": {},
-   "vorgemerkt": {
+   "positionen": {
     "ETH": {
-     "art": "kauf",
-     "grund": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
-     "stop_abstand": 107.0362086626734
+     "coin": "ETH",
+     "menge": 2.8240312610528,
+     "einstieg": 1610.98509,
+     "einstieg_zeit": 1798200000000,
+     "stop": 1505.6387672245314,
+     "hoechster_schluss": 1610.98509,
+     "geliehen": 0.0,
+     "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
     }
    },
+   "vorgemerkt": {},
    "trades": [],
-   "wert": 10000.0,
+   "wert": 9892.91,
    "abgeschlossene_trades": 0,
    "urteil": "laeuft"
   }
@@ -72,7 +82,7 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 8267.02
+  "wert": 8122.32
  },
  "bremse": {
   "aktiv": true,
@@ -82,6 +92,16 @@
   "nachrichten_ok": true
  },
  "ereignisse": [
+  {
+   "zeit": 1798200000000,
+   "konto": "mutig",
+   "text": "ETH gekauft zu 1.611 $ – Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
+  },
+  {
+   "zeit": 1798200000000,
+   "konto": "ohne_bremse",
+   "text": "ETH gekauft zu 1.611 $ – Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
+  },
   {
    "zeit": 1798185600000,
    "konto": "mutig",
