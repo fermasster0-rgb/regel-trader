@@ -3,12 +3,12 @@
  "tag": 30,
  "abgeschlossene_tage": 29,
  "letzte_kerze": {
-  "BTC": 1798214400000,
-  "ETH": 1798214400000
+  "BTC": 1798228800000,
+  "ETH": 1798228800000
  },
  "preise": {
-  "BTC": 49462.01,
-  "ETH": 1577.04
+  "BTC": 49907.12,
+  "ETH": 1589.23
  },
  "parameter": {
   "n_trend": 200,
@@ -31,7 +31,7 @@
      "menge": 0.9413437536842667,
      "einstieg": 1610.98509,
      "einstieg_zeit": 1798200000000,
-     "stop": 1505.6387672245314,
+     "stop": 1506.2356474227793,
      "hoechster_schluss": 1610.98509,
      "geliehen": 0.0,
      "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
@@ -39,7 +39,7 @@
    },
    "vorgemerkt": {},
    "trades": [],
-   "wert": 9964.3,
+   "wert": 9975.76,
    "abgeschlossene_trades": 0,
    "urteil": "laeuft"
   },
@@ -66,7 +66,7 @@
      "menge": 2.8240312610528,
      "einstieg": 1610.98509,
      "einstieg_zeit": 1798200000000,
-     "stop": 1505.6387672245314,
+     "stop": 1506.2356474227793,
      "hoechster_schluss": 1610.98509,
      "geliehen": 0.0,
      "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
@@ -74,7 +74,7 @@
    },
    "vorgemerkt": {},
    "trades": [],
-   "wert": 9892.91,
+   "wert": 9927.28,
    "abgeschlossene_trades": 0,
    "urteil": "laeuft"
   }
@@ -82,7 +82,7 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 8122.32
+  "wert": 8195.41
  },
  "bremse": {
   "aktiv": true,
