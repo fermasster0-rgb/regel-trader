@@ -1,14 +1,14 @@
 {
  "start_ms": 1795698867008,
- "tag": 30,
- "abgeschlossene_tage": 29,
+ "tag": 31,
+ "abgeschlossene_tage": 30,
  "letzte_kerze": {
-  "BTC": 1798243200000,
-  "ETH": 1798243200000
+  "BTC": 1798272000000,
+  "ETH": 1798272000000
  },
  "preise": {
-  "BTC": 49024.12,
-  "ETH": 1562.95
+  "BTC": 49282.84,
+  "ETH": 1574.06
  },
  "parameter": {
   "n_trend": 200,
@@ -31,7 +31,7 @@
      "menge": 0.9413437536842667,
      "einstieg": 1610.98509,
      "einstieg_zeit": 1798200000000,
-     "stop": 1506.2356474227793,
+     "stop": 1511.866775370935,
      "hoechster_schluss": 1610.98509,
      "geliehen": 0.0,
      "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
@@ -39,7 +39,7 @@
    },
    "vorgemerkt": {},
    "trades": [],
-   "wert": 9951.06,
+   "wert": 9961.5,
    "abgeschlossene_trades": 0,
    "urteil": "laeuft"
   },
@@ -66,7 +66,7 @@
      "menge": 2.8240312610528,
      "einstieg": 1610.98509,
      "einstieg_zeit": 1798200000000,
-     "stop": 1506.2356474227793,
+     "stop": 1511.866775370935,
      "hoechster_schluss": 1610.98509,
      "geliehen": 0.0,
      "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
@@ -74,7 +74,7 @@
    },
    "vorgemerkt": {},
    "trades": [],
-   "wert": 9853.18,
+   "wert": 9884.51,
    "abgeschlossene_trades": 0,
    "urteil": "laeuft"
   }
@@ -82,13 +82,13 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 8050.41
+  "wert": 8092.9
  },
  "bremse": {
-  "aktiv": true,
-  "bis_ms": 1798295070000,
-  "grund": "Schock-Meldung: Coinbase exploited for more than $80 million through deposit-processing bug",
-  "quelle": "CoinDesk https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+  "aktiv": false,
+  "bis_ms": null,
+  "grund": "",
+  "quelle": "",
   "nachrichten_ok": true
  },
  "ereignisse": [
