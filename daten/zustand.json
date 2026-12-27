@@ -3,12 +3,12 @@
  "tag": 32,
  "abgeschlossene_tage": 31,
  "letzte_kerze": {
-  "BTC": 1798358400000,
-  "ETH": 1798358400000
+  "BTC": 1798372800000,
+  "ETH": 1798372800000
  },
  "preise": {
-  "BTC": 50017.82,
-  "ETH": 1598.48
+  "BTC": 49939.69,
+  "ETH": 1599.32
  },
  "parameter": {
   "n_trend": 200,
@@ -39,7 +39,7 @@
    },
    "vorgemerkt": {},
    "trades": [],
-   "wert": 9984.46,
+   "wert": 9985.25,
    "abgeschlossene_trades": 0,
    "urteil": "laeuft"
   },
@@ -74,7 +74,7 @@
    },
    "vorgemerkt": {},
    "trades": [],
-   "wert": 9953.37,
+   "wert": 9955.74,
    "abgeschlossene_trades": 0,
    "urteil": "laeuft"
   }
@@ -82,7 +82,7 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 8213.59
+  "wert": 8200.76
  },
  "bremse": {
   "aktiv": false,
