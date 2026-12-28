@@ -3,12 +3,12 @@
  "tag": 32,
  "abgeschlossene_tage": 31,
  "letzte_kerze": {
-  "BTC": 1798401600000,
-  "ETH": 1798401600000
+  "BTC": 1798430400000,
+  "ETH": 1798430400000
  },
  "preise": {
-  "BTC": 49282.2,
-  "ETH": 1578.97
+  "BTC": 48008.42,
+  "ETH": 1531.21
  },
  "parameter": {
   "n_trend": 200,
@@ -23,24 +23,26 @@
   "ohne_bremse": {
    "name": "Ohne Bremse",
    "stufe": "Ruhig",
-   "bargeld": 8481.992757498265,
+   "bargeld": 9920.687890914498,
    "pleite": false,
-   "positionen": {
-    "ETH": {
-     "coin": "ETH",
-     "menge": 0.9413437536842667,
-     "einstieg": 1610.98509,
-     "einstieg_zeit": 1798200000000,
-     "stop": 1530.637124742061,
-     "hoechster_schluss": 1610.98509,
-     "geliehen": 0.0,
-     "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
-    }
-   },
+   "positionen": {},
    "vorgemerkt": {},
-   "trades": [],
-   "wert": 9966.12,
-   "abgeschlossene_trades": 0,
+   "trades": [
+    {
+     "coin": "ETH",
+     "kauf_zeit": 1798200000000,
+     "kauf_preis": 1610.98509,
+     "verkauf_zeit": 1798430400000,
+     "verkauf_preis": 1529.8718061796899,
+     "menge": 0.9413437536842667,
+     "ergebnis_usd": -79.31210908550293,
+     "ergebnis_pct": -0.05229976443574025,
+     "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
+     "grund_verkauf": "Verlust-Limit erreicht"
+    }
+   ],
+   "wert": 9920.69,
+   "abgeschlossene_trades": 1,
    "urteil": "laeuft"
   },
   "mit_bremse": {
@@ -58,31 +60,33 @@
   "mutig": {
    "name": "Mutig",
    "stufe": "Mutig + Hebel",
-   "bargeld": 5445.978272494793,
+   "bargeld": 9762.063672743492,
    "pleite": false,
-   "positionen": {
-    "ETH": {
-     "coin": "ETH",
-     "menge": 2.8240312610528,
-     "einstieg": 1610.98509,
-     "einstieg_zeit": 1798200000000,
-     "stop": 1530.637124742061,
-     "hoechster_schluss": 1610.98509,
-     "geliehen": 0.0,
-     "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
-    }
-   },
+   "positionen": {},
    "vorgemerkt": {},
-   "trades": [],
-   "wert": 9898.35,
-   "abgeschlossene_trades": 0,
+   "trades": [
+    {
+     "coin": "ETH",
+     "kauf_zeit": 1798200000000,
+     "kauf_preis": 1610.98509,
+     "verkauf_zeit": 1798430400000,
+     "verkauf_preis": 1529.8718061796899,
+     "menge": 2.8240312610528,
+     "ergebnis_usd": -237.93632725650858,
+     "ergebnis_pct": -0.05229976443574021,
+     "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
+     "grund_verkauf": "Verlust-Limit erreicht"
+    }
+   ],
+   "wert": 9762.06,
+   "abgeschlossene_trades": 1,
    "urteil": "laeuft"
   }
  },
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 8092.79
+  "wert": 7883.62
  },
  "bremse": {
   "aktiv": false,
@@ -92,6 +96,16 @@
   "nachrichten_ok": true
  },
  "ereignisse": [
+  {
+   "zeit": 1798430400000,
+   "konto": "mutig",
+   "text": "ETH verkauft zu 1.530 $ – Verlust-Limit erreicht"
+  },
+  {
+   "zeit": 1798430400000,
+   "konto": "ohne_bremse",
+   "text": "ETH verkauft zu 1.530 $ – Verlust-Limit erreicht"
+  },
   {
    "zeit": 1798200000000,
    "konto": "mutig",

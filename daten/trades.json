@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "konto": "ohne_bremse",
+  "coin": "ETH",
+  "kauf_zeit": 1798200000000,
+  "kauf_preis": 1610.99,
+  "verkauf_zeit": 1798430400000,
+  "verkauf_preis": 1529.87,
+  "menge": 0.9413437536842667,
+  "ergebnis_usd": -79.31,
+  "ergebnis_pct": -5.23,
+  "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
+  "grund_verkauf": "Verlust-Limit erreicht"
+ },
+ {
+  "konto": "mutig",
+  "coin": "ETH",
+  "kauf_zeit": 1798200000000,
+  "kauf_preis": 1610.99,
+  "verkauf_zeit": 1798430400000,
+  "verkauf_preis": 1529.87,
+  "menge": 2.8240312610528,
+  "ergebnis_usd": -237.94,
+  "ergebnis_pct": -5.23,
+  "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
+  "grund_verkauf": "Verlust-Limit erreicht"
+ }
+]
