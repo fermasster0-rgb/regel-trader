@@ -3,12 +3,12 @@
  "tag": 34,
  "abgeschlossene_tage": 33,
  "letzte_kerze": {
-  "BTC": 1798531200000,
-  "ETH": 1798531200000
+  "BTC": 1798560000000,
+  "ETH": 1798560000000
  },
  "preise": {
-  "BTC": 48287.06,
-  "ETH": 1548.71
+  "BTC": 47849.36,
+  "ETH": 1531.26
  },
  "parameter": {
   "n_trend": 200,
@@ -86,13 +86,13 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 7929.38
+  "wert": 7857.5
  },
  "bremse": {
-  "aktiv": false,
-  "bis_ms": null,
-  "grund": "",
-  "quelle": "",
+  "aktiv": true,
+  "bis_ms": 1798652509000,
+  "grund": "Schock-Meldung: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+  "quelle": "Cointelegraph https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "nachrichten_ok": true
  },
  "ereignisse": [
