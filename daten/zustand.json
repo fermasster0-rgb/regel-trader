@@ -1,14 +1,14 @@
 {
  "start_ms": 1795698867008,
- "tag": 34,
- "abgeschlossene_tage": 33,
+ "tag": 35,
+ "abgeschlossene_tage": 34,
  "letzte_kerze": {
-  "BTC": 1798603200000,
-  "ETH": 1798603200000
+  "BTC": 1798632000000,
+  "ETH": 1798632000000
  },
  "preise": {
-  "BTC": 48623.19,
-  "ETH": 1575.0
+  "BTC": 48891.74,
+  "ETH": 1577.61
  },
  "parameter": {
   "n_trend": 200,
@@ -86,13 +86,13 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 7984.57
+  "wert": 8028.67
  },
  "bremse": {
   "aktiv": true,
-  "bis_ms": 1798652509000,
-  "grund": "Schock-Meldung: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-  "quelle": "Cointelegraph https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "bis_ms": 1798729900000,
+  "grund": "Schock-Meldung: Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+  "quelle": "CoinDesk https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
   "nachrichten_ok": true
  },
  "ereignisse": [
