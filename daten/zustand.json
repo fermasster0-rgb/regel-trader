@@ -3,12 +3,12 @@
  "tag": 35,
  "abgeschlossene_tage": 34,
  "letzte_kerze": {
-  "BTC": 1798632000000,
-  "ETH": 1798632000000
+  "BTC": 1798646400000,
+  "ETH": 1798646400000
  },
  "preise": {
-  "BTC": 48891.74,
-  "ETH": 1577.61
+  "BTC": 48417.16,
+  "ETH": 1560.82
  },
  "parameter": {
   "n_trend": 200,
@@ -86,13 +86,13 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 8028.67
+  "wert": 7950.74
  },
  "bremse": {
   "aktiv": true,
-  "bis_ms": 1798729900000,
-  "grund": "Schock-Meldung: Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-  "quelle": "CoinDesk https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+  "bis_ms": 1798741550000,
+  "grund": "Schock-Meldung: Bittensor co-founder pledges to repay users after $39M hack",
+  "quelle": "Cointelegraph https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "nachrichten_ok": true
  },
  "ereignisse": [
