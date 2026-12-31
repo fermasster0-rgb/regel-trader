@@ -3,12 +3,12 @@
  "tag": 35,
  "abgeschlossene_tage": 34,
  "letzte_kerze": {
-  "BTC": 1798646400000,
-  "ETH": 1798646400000
+  "BTC": 1798675200000,
+  "ETH": 1798675200000
  },
  "preise": {
-  "BTC": 48417.16,
-  "ETH": 1560.82
+  "BTC": 51128.1,
+  "ETH": 1645.05
  },
  "parameter": {
   "n_trend": 200,
@@ -26,7 +26,18 @@
    "bargeld": 9920.687890914498,
    "pleite": false,
    "positionen": {},
-   "vorgemerkt": {},
+   "vorgemerkt": {
+    "BTC": {
+     "art": "kauf",
+     "grund": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
+     "stop_abstand": 2669.370738255437
+    },
+    "ETH": {
+     "art": "kauf",
+     "grund": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
+     "stop_abstand": 93.52633303552453
+    }
+   },
    "trades": [
     {
      "coin": "ETH",
@@ -63,7 +74,18 @@
    "bargeld": 9762.063672743492,
    "pleite": false,
    "positionen": {},
-   "vorgemerkt": {},
+   "vorgemerkt": {
+    "BTC": {
+     "art": "kauf",
+     "grund": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
+     "stop_abstand": 2669.370738255437
+    },
+    "ETH": {
+     "art": "kauf",
+     "grund": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
+     "stop_abstand": 93.52633303552453
+    }
+   },
    "trades": [
     {
      "coin": "ETH",
@@ -86,7 +108,7 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 7950.74
+  "wert": 8395.91
  },
  "bremse": {
   "aktiv": true,
@@ -96,6 +118,26 @@
   "nachrichten_ok": true
  },
  "ereignisse": [
+  {
+   "zeit": 1798675200000,
+   "konto": "mutig",
+   "text": "ETH-Kauf vorgemerkt – Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
+  },
+  {
+   "zeit": 1798675200000,
+   "konto": "ohne_bremse",
+   "text": "ETH-Kauf vorgemerkt – Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
+  },
+  {
+   "zeit": 1798675200000,
+   "konto": "mutig",
+   "text": "BTC-Kauf vorgemerkt – Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
+  },
+  {
+   "zeit": 1798675200000,
+   "konto": "ohne_bremse",
+   "text": "BTC-Kauf vorgemerkt – Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
+  },
   {
    "zeit": 1798430400000,
    "konto": "mutig",
