@@ -3,12 +3,12 @@
  "tag": 36,
  "abgeschlossene_tage": 35,
  "letzte_kerze": {
-  "BTC": 1798732800000,
-  "ETH": 1798732800000
+  "BTC": 1798747200000,
+  "ETH": 1798747200000
  },
  "preise": {
-  "BTC": 49342.73,
-  "ETH": 1592.05
+  "BTC": 49382.95,
+  "ETH": 1599.62
  },
  "parameter": {
   "n_trend": 200,
@@ -62,7 +62,7 @@
      "grund_verkauf": "Verlust-Limit erreicht"
     }
    ],
-   "wert": 9786.1,
+   "wert": 9795.7,
    "abgeschlossene_trades": 1,
    "urteil": "laeuft"
   },
@@ -81,7 +81,7 @@
   "mutig": {
    "name": "Mutig",
    "stufe": "Mutig + Hebel",
-   "bargeld": -0.22366093721817923,
+   "bargeld": -0.279576171522724,
    "pleite": false,
    "positionen": {
     "BTC": {
@@ -120,7 +120,7 @@
      "grund_verkauf": "Verlust-Limit erreicht"
     }
    ],
-   "wert": 9364.45,
+   "wert": 9392.73,
    "abgeschlossene_trades": 1,
    "urteil": "laeuft"
   }
@@ -128,7 +128,7 @@
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 8102.73
+  "wert": 8109.33
  },
  "bremse": {
   "aktiv": false,
