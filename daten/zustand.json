@@ -1,14 +1,14 @@
 {
  "start_ms": 1795698867008,
- "tag": 36,
- "abgeschlossene_tage": 35,
+ "tag": 37,
+ "abgeschlossene_tage": 36,
  "letzte_kerze": {
-  "BTC": 1798776000000,
-  "ETH": 1798776000000
+  "BTC": 1798804800000,
+  "ETH": 1798804800000
  },
  "preise": {
-  "BTC": 49422.96,
-  "ETH": 1600.36
+  "BTC": 49102.2,
+  "ETH": 1617.02
  },
  "parameter": {
   "n_trend": 200,
@@ -23,25 +23,15 @@
   "ohne_bremse": {
    "name": "Ohne Bremse",
    "stufe": "Ruhig",
-   "bargeld": 6235.764855825281,
+   "bargeld": 8069.426136163385,
    "pleite": false,
    "positionen": {
-    "BTC": {
-     "coin": "BTC",
-     "menge": 0.03752425604242252,
-     "einstieg": 51153.674054999996,
-     "einstieg_zeit": 1798689600000,
-     "stop": 48825.817106735456,
-     "hoechster_schluss": 51264.68,
-     "geliehen": 0.0,
-     "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
-    },
     "ETH": {
      "coin": "ETH",
      "menge": 1.070391232930503,
      "einstieg": 1645.8825299999999,
      "einstieg_zeit": 1798689600000,
-     "stop": 1559.0949689486447,
+     "stop": 1560.4833661665987,
      "hoechster_schluss": 1645.8825299999999,
      "geliehen": 0.0,
      "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
@@ -60,10 +50,22 @@
      "ergebnis_pct": -0.05229976443574025,
      "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
      "grund_verkauf": "Verlust-Limit erreicht"
+    },
+    {
+     "coin": "BTC",
+     "kauf_zeit": 1798689600000,
+     "kauf_preis": 51153.674054999996,
+     "verkauf_zeit": 1798804800000,
+     "verkauf_preis": 48914.94117938337,
+     "menge": 0.03752425604242252,
+     "ergebnis_usd": -87.76178597509274,
+     "ergebnis_pct": -0.04572108522129512,
+     "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
+     "grund_verkauf": "Verlust-Limit erreicht"
     }
    ],
-   "wert": 9797.99,
-   "abgeschlossene_trades": 1,
+   "wert": 9797.67,
+   "abgeschlossene_trades": 2,
    "urteil": "laeuft"
   },
   "mit_bremse": {
@@ -81,25 +83,15 @@
   "mutig": {
    "name": "Mutig",
    "stufe": "Mutig + Hebel",
-   "bargeld": -0.39140664013181364,
+   "bargeld": 5412.524076037038,
    "pleite": false,
    "positionen": {
-    "BTC": {
-     "coin": "BTC",
-     "menge": 0.11077281559092307,
-     "einstieg": 51153.674054999996,
-     "einstieg_zeit": 1798689600000,
-     "stop": 48825.817106735456,
-     "hoechster_schluss": 51264.68,
-     "geliehen": 0.0,
-     "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
-    },
     "ETH": {
      "coin": "ETH",
      "menge": 3.161259848284382,
      "einstieg": 1645.8825299999999,
      "einstieg_zeit": 1798689600000,
-     "stop": 1559.0949689486447,
+     "stop": 1560.4833661665987,
      "hoechster_schluss": 1645.8825299999999,
      "geliehen": 1118.3046860908962,
      "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend"
@@ -118,17 +110,29 @@
      "ergebnis_pct": -0.05229976443574021,
      "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
      "grund_verkauf": "Verlust-Limit erreicht"
+    },
+    {
+     "coin": "BTC",
+     "kauf_zeit": 1798689600000,
+     "kauf_preis": 51153.674054999996,
+     "verkauf_zeit": 1798804800000,
+     "verkauf_preis": 48914.94117938337,
+     "menge": 0.11077281559092307,
+     "ergebnis_usd": -259.0756262498145,
+     "ergebnis_pct": -0.045721085221295095,
+     "grund_kauf": "Ausbruch über das 40-Kerzen-Hoch im Aufwärtstrend",
+     "grund_verkauf": "Verlust-Limit erreicht"
     }
    ],
-   "wert": 9399.38,
-   "abgeschlossene_trades": 1,
+   "wert": 9398.37,
+   "abgeschlossene_trades": 2,
    "urteil": "laeuft"
   }
  },
  "btc_halten": {
   "menge": 0.16445985829744003,
   "start_preis": 60714.01,
-  "wert": 8115.9
+  "wert": 8063.23
  },
  "bremse": {
   "aktiv": false,
@@ -138,6 +142,16 @@
   "nachrichten_ok": true
  },
  "ereignisse": [
+  {
+   "zeit": 1798804800000,
+   "konto": "mutig",
+   "text": "BTC verkauft zu 48.915 $ – Verlust-Limit erreicht"
+  },
+  {
+   "zeit": 1798804800000,
+   "konto": "ohne_bremse",
+   "text": "BTC verkauft zu 48.915 $ – Verlust-Limit erreicht"
+  },
   {
    "zeit": 1798689600000,
    "konto": "mutig",
